@@ -1,0 +1,21 @@
+import api from "./api";
+
+export const registerUser = (data) => {
+  return api.post("/auth/register", data);
+};
+
+export const loginUser = (data) => {
+  return api.post("/auth/login", data);
+};
+
+export const logoutUser = () => {
+  return api.post("/auth/logout");
+};
+
+export const isAuth = () => {
+  return api.get("/auth/is_auth");
+};
+
+export const getMe = () => {
+  return api.get("/auth/me");
+};
